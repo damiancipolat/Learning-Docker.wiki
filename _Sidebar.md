@@ -1,4 +1,3 @@
-## oooooooooooo
 ### oooooo
 * 8
 * 8
